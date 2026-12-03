@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#112b25" />
+    <meta
+      name="description"
+      content="Pesquise peças e compare ofertas de lojas do Vale do Rio Doce e do Vale do Aço."
+    />
+    <title>ValePeça · Comparador de preços</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell nav">
+        <a class="brand" href="./" aria-label="ValePeça, início"
+          ><span class="symbol" aria-hidden="true"></span>Vale<span>Peça</span></a
+        ><button class="manage" id="manage"><span aria-hidden="true">＋</span> Gerenciar lojas</button>
+      </div>
+    </header>
+    <main>
+      <div class="hero">
+        <div class="shell hero-inner">
+          <div class="tread" aria-hidden="true"></div>
+          <h1>Comparador de peças</h1>
+          <p>Encontre ofertas no Vale do Rio Doce e no Vale do Aço.</p>
+          <form id="search" role="search">
+            <label class="sr" for="query">Produto, medida ou código da peça</label
+            ><i class="lens" aria-hidden="true"></i
+            ><input
+              id="query"
+              name="q"
+              type="search"
+              placeholder="Produto, medida ou código da peça"
+              maxlength="160"
+              autocomplete="off"
+              required
+            /><button class="primary">Pesquisar</button>
+          </form>
+          <div class="suggestions">
+            <span>Buscas rápidas</span><button type="button">175/65 R14</button
+            ><button type="button">205/55 R16</button><button type="button">Firestone F700</button>
+          </div>
+        </div>
+      </div>
+      <div class="shell workspace">
+        <aside>
+          <fieldset>
+            <legend>Lojas na busca</legend>
+            <div id="shops"></div>
+          </fieldset>
+        </aside>
+        <section class="results" aria-labelledby="result-title">
+          <div class="result-head">
+            <div>
+              <h2 id="result-title">Ofertas</h2>
+              <p id="summary" role="status">Carregando catálogo…</p>
+            </div>
+            <label class="sort"
+              >Ordenar<select id="order">
+                <option value="price">Menor preço</option>
+                <option value="store">Loja (A–Z)</option>
+                <option value="name">Produto (A–Z)</option>
+              </select></label
+            >
+          </div>
+          <div id="items"></div>
+          <div id="notices"></div>
+          <details id="web">
+            <summary>Resultados do Google nas lojas selecionadas</summary>
+            <p id="web-status" role="status"></p>
+            <div id="google-results"></div>
+          </details>
+        </section>
+      </div>
+    </main>
+    <dialog id="settings">
+      <div class="dialog-head">
+        <h2>Gerenciar lojas</h2>
+        <button id="close" aria-label="Fechar">×</button>
+      </div>
+      <p>
+        As lojas adicionais ficam salvas neste navegador. Para incluí-las na busca, cadastre o domínio
+        também no
+        <a
+          href="https://programmablesearchengine.google.com/controlpanel/all"
+          target="_blank"
+          rel="noopener"
+          >painel do Google</a
+        >.
+      </p>
+      <div id="registered"></div>
+      <form id="add">
+        <h3>Adicionar loja</h3>
+        <label>Nome da loja<input id="shop-name" maxlength="60" required /></label
+        ><label
+          >Site da loja<input id="domain" placeholder="exemplo.com.br" maxlength="253" required /></label
+        ><label>Cidade (opcional)<input id="city" maxlength="60" /></label>
+        <p id="form-error" role="alert"></p>
+        <button class="primary">Adicionar loja</button>
+      </form>
+    </dialog>
+    <footer>
+      <div class="shell">ValePeça <span>·</span> Comparador regional de autopeças</div>
+    </footer>
+  </body>
+</html>

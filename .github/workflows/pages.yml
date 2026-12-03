@@ -1,0 +1,55 @@
+name: Atualizar ofertas e publicar no Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9,21 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: valepeca-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run test:browser
+      - uses: actions/cache/restore@v6.1.0
+        with:
+          path: public/catalog.json
+          key: ofertas-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ofertas-v1-
+      - run: npm run refresh
+      - uses: actions/cache/save@v6.1.0
+        with:
+          path: public/catalog.json
+          key: ofertas-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1

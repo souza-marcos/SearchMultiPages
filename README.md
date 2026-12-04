@@ -6,7 +6,7 @@ Comparador regional de autopeças para GitHub Pages. A página inicial já traz 
 
 1. Envie o projeto para a branch `main` do seu repositório, incluindo a pasta `.github/workflows`.
 2. No GitHub, em **Settings → Pages → Build and deployment → Source**, selecione **GitHub Actions**.
-3. Na aba **Actions**, abra **Atualizar ofertas e publicar no Pages** e clique em **Run workflow** na branch `main`. O job `deploy` mostra o endereço do site.
+3. Na aba **Actions**, abra **Atualizar ofertas e publicar no Pages** e clique em **Run workflow** na branch `main`. O workflow coleta os catálogos, sincroniza o site com a branch `gh-pages` e inicia a publicação. Abra **Settings → Pages** para ver o endereço.
 4. Abra o mecanismo `e3cef4e1b69854428` no [painel do Google](https://programmablesearchengine.google.com/controlpanel/all). Em **Sites a pesquisar**, inclua os três domínios abaixo. A mesma configuração é necessária para novos domínios em um mecanismo restrito. O ID do mecanismo pode ser trocado em `public/catalog.mjs`.
 
 ```text
@@ -15,7 +15,7 @@ oleopneusbrasil.com.br
 mrpneusvaledoaco.com.br
 ```
 
-O GitHub Actions publica apenas `public/`. Os caminhos relativos funcionam tanto em um domínio próprio quanto em `usuario.github.io/nome-do-repositorio/`. O navegador executa o componente oficial do Google. O ID público do mecanismo é a única configuração desse componente.
+O workflow de atualização prepara os arquivos e o workflow de publicação fica disponível em `.github/workflows/deploy-pages.yml`. Ele também é copiado para a branch `gh-pages`, de onde inicia o deploy autorizado pelo ambiente deste repositório. Os caminhos relativos funcionam tanto em um domínio próprio quanto em `usuario.github.io/nome-do-repositorio/`. O navegador executa o componente oficial do Google. O ID público do mecanismo é a única configuração desse componente.
 
 ## Preços e atualização
 

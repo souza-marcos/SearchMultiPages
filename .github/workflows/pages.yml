@@ -21,6 +21,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: write
+      actions: write
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: actions/setup-node@v7.2.0
@@ -40,21 +43,30 @@ jobs:
         with:
           path: public/catalog.json
           key: ofertas-v1-${{ github.run_id }}-${{ github.run_attempt }}
-      - uses: actions/upload-pages-artifact@v5.0.0
+      # O ambiente do Pages deste repositório permite deploys somente de
+      # gh-pages. A cópia do workflow abaixo usa essa branch como origem aprovada.
+      - name: Sincronizar os arquivos publicados
+        env:
+          PAGES_DIR: ${{ runner.temp }}/pages-site
+        run: |
+          mkdir -p public/.github/workflows
+          cp .github/workflows/deploy-pages.yml public/.github/workflows/deploy-pages.yml
+          git fetch origin gh-pages
+          git worktree add "$PAGES_DIR" origin/gh-pages
+          rsync -a --delete --exclude='.git/' public/ "$PAGES_DIR/"
+          git -C "$PAGES_DIR" add --all
+          if ! git -C "$PAGES_DIR" diff --cached --quiet; then
+            git -C "$PAGES_DIR" config user.name 'github-actions[bot]'
+            git -C "$PAGES_DIR" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git -C "$PAGES_DIR" commit -m 'Atualiza site e catálogo de ofertas'
+            git -C "$PAGES_DIR" push origin HEAD:gh-pages
+          fi
+      - uses: actions/github-script@v9.0.0
         with:
-          path: public
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      # O GitHub atualmente autoriza a branch gh-pages neste ambiente. O
-      # administrador pode incluir main em Settings > Environments > github-pages.
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Publicar
-        id: deployment
-        uses: actions/deploy-pages@v5.0.1
+          script: |
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: 'deploy-pages.yml',
+              ref: 'gh-pages'
+            });

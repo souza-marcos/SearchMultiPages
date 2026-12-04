@@ -23,7 +23,6 @@ jobs:
     timeout-minutes: 20
     permissions:
       contents: write
-      actions: write
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: actions/setup-node@v7.2.0
@@ -44,13 +43,11 @@ jobs:
           path: public/catalog.json
           key: ofertas-v1-${{ github.run_id }}-${{ github.run_attempt }}
       # O ambiente do Pages deste repositório permite deploys somente de
-      # gh-pages. A cópia do workflow abaixo usa essa branch como origem aprovada.
+      # gh-pages. A origem de publicação do Pages também é essa branch.
       - name: Sincronizar os arquivos publicados
         env:
           PAGES_DIR: ${{ runner.temp }}/pages-site
         run: |
-          mkdir -p public/.github/workflows
-          cp .github/workflows/deploy-pages.yml public/.github/workflows/deploy-pages.yml
           git fetch origin gh-pages:refs/remotes/origin/gh-pages
           git worktree add "$PAGES_DIR" origin/gh-pages
           # Em worktrees, .git é um arquivo, não uma pasta. Preserve-o ao limpar a cópia.
@@ -62,12 +59,3 @@ jobs:
             git -C "$PAGES_DIR" commit -m 'Atualiza site e catálogo de ofertas'
             git -C "$PAGES_DIR" push origin HEAD:gh-pages
           fi
-      - uses: actions/github-script@v9.0.0
-        with:
-          script: |
-            await github.rest.actions.createWorkflowDispatch({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              workflow_id: 'deploy-pages.yml',
-              ref: 'gh-pages'
-            });

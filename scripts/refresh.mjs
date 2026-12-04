@@ -8,14 +8,20 @@ const now = new Date().toISOString();
 const previous = JSON.parse(await readFile(file, 'utf8').catch(() => '{}'));
 const browser = await chromium.launch({ channel: 'chrome', headless: true });
 const snapshot = { stores: {} };
+// Os sites apresentam valores em reais no HTML. Converter a vírgula decimal
+// para centavos mantém as comparações e a persistência exatas.
 function cents(text) {
   const m = text?.match(/R\$\s*([\d.]+,\d{2})/);
   return m ? Number(m[1].replace(/[.,]/g, '')) : null;
 }
+// Falhas HTTP ou timeout invalidam a coleta desta loja, sem interromper as
+// demais consultas executadas em paralelo.
 async function visit(page, url) {
   const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
   if (!response?.ok()) throw new Error('HTTP ' + response?.status());
 }
+// Percorre as páginas do catálogo da Libercar e deduplica por SKU. O preço
+// anunciado no Pix e o parcelamento são campos diferentes para o usuário.
 async function libercar(page) {
   let next = 'https://libercar.com.br/produtos/',
     partial = false;
@@ -66,6 +72,8 @@ async function libercar(page) {
   }
   return { items: [...items.values()], partial: partial || Boolean(next) };
 }
+// A loja renderiza seu catálogo com JavaScript, então a coleta lê os cartões
+// depois que o navegador terminou de montá-los.
 async function oleo(page) {
   await visit(page, 'https://oleopneusbrasil.com.br/pneus/');
   const links = page.getByRole('link', { name: 'Ficha Técnica', exact: true });
@@ -94,6 +102,8 @@ async function oleo(page) {
       })),
   };
 }
+// Esta loja exibe ofertas por medida em vez de páginas individuais. Quando o
+// texto não informa se o preço é por unidade ou por par, a quantidade fica vazia.
 async function mr(page) {
   const url = 'https://mrpneusvaledoaco.com.br/';
   await visit(page, url);
@@ -143,6 +153,8 @@ try {
         console.log(shop.name, valid.length, partial ? '(parcial)' : '');
       } catch (error) {
         console.warn(shop.name, error.message.split('\n')[0]);
+        // Preserva a última coleta como referência, mantendo data e status de
+        // falha para que a interface não a apresente como preço atual.
         const old = previous.stores?.[shop.id];
         snapshot.stores[shop.id] = {
           status: 'unavailable',
@@ -158,5 +170,7 @@ try {
 } finally {
   await browser.close();
 }
+// Grava primeiro num arquivo temporário e renomeia ao final para evitar que o
+// Pages receba um JSON truncado se a execução for interrompida durante a escrita.
 await writeFile(new URL('./catalog.json.tmp', file), JSON.stringify(snapshot, null, 2) + '\n');
 await rename(new URL('./catalog.json.tmp', file), file);

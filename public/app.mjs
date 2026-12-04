@@ -24,6 +24,8 @@ const link = (label, url) => {
   a.rel = 'noopener noreferrer';
   return a;
 };
+// Preferências são locais ao navegador; o comparador não precisa de conta nem
+// envia seleção ou lojas pessoais para um servidor.
 function read(key, fallback) {
   try {
     return JSON.parse(localStorage.getItem('valepeca:' + key)) ?? fallback;
@@ -56,6 +58,8 @@ function domainOf(value) {
     return '';
   }
 }
+// Lojas adicionadas aqui servem para a busca do Google neste navegador. O
+// coletor agendado só cobre os domínios que têm um adaptador no servidor.
 const stored = read('stores', []);
 let extras = Array.isArray(stored)
   ? stored.filter(
@@ -124,6 +128,7 @@ function showStores() {
     $('registered').append(row);
   }
 }
+// Atualiza a lista e a busca depois de uma alteração persistida nas lojas.
 function persistStores() {
   save('stores', extras);
   save('selected', [...selected]);
@@ -154,6 +159,8 @@ function compare(queryText) {
   query = queryText.trim().slice(0, 160);
   if (!query) return;
   $('query').value = query;
+  // Mantém o termo na URL para que uma busca possa ser compartilhada e aberta
+  // novamente sem alterar o endereço ao alternar filtros.
   const url = new URL(location.href);
   url.searchParams.set('q', query);
   history.replaceState(null, '', url);
@@ -184,6 +191,8 @@ function renderOffer(row, shop, best) {
   if (row.checked)
     info.append(el('div', 'Consulta em ' + dateText(row.checked) + ' (Brasília)', 'when'));
   if (best) info.append(el('span', 'Menor preço para este produto', 'best'));
+  // Exibe o valor e a forma de pagamento em campos separados para não comparar
+  // silenciosamente preço à vista, preço parcelado e valores por conjunto.
   if (row.price) {
     if (row.from) price.append(el('div', 'A partir de', 'terms'));
     price.append(el('div', money(row.price), 'amount'));
@@ -209,6 +218,8 @@ function renderOffer(row, shop, best) {
   card.append(info, price);
   return card;
 }
+// Combina ofertas verificadas pelo coletor com páginas de produto do Google.
+// O preço em cache só aparece enquanto a última coleta tiver até sete dias.
 function render() {
   const list = $('items'),
     notes = $('notices');
@@ -304,6 +315,8 @@ function setWeb(state, message) {
   $('web-status').textContent = message;
   render();
 }
+// A API do Google só existe depois de o script carregar e de o elemento ser
+// criado no callback de inicialização.
 function executeGoogle() {
   if (!googleQuery || !widget) return;
   try {
@@ -312,6 +325,8 @@ function executeGoogle() {
     setWeb('failed', 'Busca do Google indisponível.');
   }
 }
+// O índice complementa os catálogos, mas não substitui a coleta de preço, pois
+// seus snippets podem não trazer preço ou podem refletir uma indexação antiga.
 function search() {
   clearTimeout(timeout);
   googleRows = [];
@@ -335,6 +350,8 @@ window.__gcse = {
   parsetags: 'explicit',
   initializationCallback() {
     const api = window.google.search.cse.element;
+    // Busca separada permite mostrar controles próprios e manter o layout da
+    // comparação independente dos elementos visuais do Google.
     api.render({
       div: 'google-results',
       tag: 'searchresults-only',
@@ -347,6 +364,8 @@ window.__gcse = {
   searchCallbacks: {
     web: {
       ready(_name, q, _promos, results) {
+        // Ignora respostas de consultas anteriores que chegaram depois de o
+        // usuário trocar o termo ou as lojas selecionadas.
         if (q !== googleQuery) return;
         clearTimeout(timeout);
         googleRows = results

@@ -1,3 +1,5 @@
+// Extrai um cartão por vez dentro do contexto do navegador para aproveitar
+// atributos estruturados do produto sem tentar interpretar HTML no servidor.
 export function readLibercarCards(cards) {
   return cards.map((card) => {
     const title = card.querySelector('h3 a');

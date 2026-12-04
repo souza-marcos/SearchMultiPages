@@ -10,6 +10,8 @@ export const regional = [
   { id: 'mr', name: 'MR Pneus Vale do Aço', city: 'Ipatinga', domain: 'mrpneusvaledoaco.com.br' },
 ];
 
+// Unifica acentos, pontuação e grafias de medidas para que a busca local
+// encontre a mesma peça em catálogos com formatos diferentes.
 export function normalized(value) {
   return String(value ?? '')
     .normalize('NFD')
@@ -19,6 +21,8 @@ export function normalized(value) {
     .replace(/[^a-z0-9]+/g, ' ')
     .trim();
 }
+// Exige todos os termos em nome, código ou identificadores da peça para evitar
+// que uma busca por vários termos retorne correspondências parciais.
 export function matches(item, query) {
   const words = normalized(query).split(' ').filter(Boolean);
   const description = normalized(
@@ -26,6 +30,8 @@ export function matches(item, query) {
   );
   return words.every((word) => description.includes(word));
 }
+// Aceita apenas URLs HTTPS do domínio cadastrado, inclusive subdomínios, antes
+// de exibir links recebidos dos catálogos ou do Google.
 export function safeUrl(raw, domain) {
   try {
     const u = new URL(raw);
@@ -40,20 +46,28 @@ export function safeUrl(raw, domain) {
   } catch {}
   return null;
 }
+// Guarda valores monetários em centavos até a formatação para evitar erros de
+// arredondamento causados por números decimais binários.
 export function money(cents) {
   return new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(cents / 100);
 }
+// Interpreta uma data sem horário como válida até o fim do dia local em Minas
+// Gerais para não retirar promoções antes de seu último dia.
 export function expired(date, now = Date.now()) {
   if (!date) return false;
   const end = /^\d{4}-\d{2}-\d{2}$/.test(date) ? date + 'T23:59:59-03:00' : date;
   const limit = Date.parse(end);
   return !Number.isFinite(limit) || limit < now;
 }
+// Limita a confiança em valores coletados a sete dias. Depois desse prazo o
+// app mantém o produto e o link, mas pede ao usuário que confira o preço.
 export function recent(date, now = Date.now()) {
   const age = now - Date.parse(date);
   return Number.isFinite(age) && age >= -60000 && age <= 7 * 86400000;
 }
 // O SKU de uma loja não identifica o produto no catálogo de outra.
+// Só marca menor preço quando há identidade compartilhável, preço confirmado,
+// quantidade unitária conhecida e mesma condição de pagamento em duas lojas.
 export function bestOffers(rows) {
   const groups = new Map();
   for (const r of rows) {
@@ -82,6 +96,8 @@ export function bestOffers(rows) {
   }
   return best;
 }
+// O componente do Google devolve redirecionamentos e rich snippets opcionais.
+// O preço só é aproveitado quando há um produto e uma oferta em BRL inequívocos.
 export function googleOffer(result, stores) {
   let url;
   try {

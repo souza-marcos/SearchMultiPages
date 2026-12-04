@@ -1,9 +1,15 @@
 {
   "stores": {
+    "mr": {
+      "status": "unavailable",
+      "attempted": "2026-12-04T18:02:17.960Z",
+      "checked": null,
+      "items": []
+    },
     "oleo": {
       "status": "ok",
-      "checked": "2026-12-03T19:47:55.002Z",
-      "attempted": "2026-12-03T19:47:55.002Z",
+      "checked": "2026-12-04T18:02:17.960Z",
+      "attempted": "2026-12-04T18:02:17.960Z",
       "items": [
         {
           "name": "Pneu Firestone F700 175/65 R14",
@@ -124,29 +130,11 @@
         }
       ]
     },
-    "mr": {
-      "status": "unavailable",
-      "attempted": "2026-12-03T19:47:55.002Z",
-      "checked": null,
-      "items": []
-    },
     "libercar": {
       "status": "ok",
-      "checked": "2026-12-03T19:47:55.002Z",
-      "attempted": "2026-12-03T19:47:55.002Z",
+      "checked": "2026-12-04T18:02:17.960Z",
+      "attempted": "2026-12-04T18:02:17.960Z",
       "items": [
-        {
-          "name": "265/65R17 112H WRANGLER WORKHORSE AT SL (111438)",
-          "sku": "111438",
-          "url": "https://libercar.com.br/produtos/",
-          "price": 102617,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 13943,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
         {
           "name": "PNEU 255/50R19 EAGLE F1 ASYMMETRIC SUV 107 Y",
           "sku": "103789",
@@ -172,13 +160,13 @@
           "available": true
         },
         {
-          "name": "175/65R14 86H KELLY EDGE TOURING 2 SL (118299)",
-          "sku": "118299",
-          "url": "https://libercar.com.br/produto/175-65r14-86h-kelly-edge-touring-2-sl-118299/",
-          "price": 27812,
+          "name": "175/70R13 82T KELLY EDGE TOURING 2 SL (117808)",
+          "sku": "117808",
+          "url": "https://libercar.com.br/produto/175-70r13-82t-kelly-edge-touring-2-sl-117808/",
+          "price": 25824,
           "payment": "Pix",
           "installments": 8,
-          "installment": 3779,
+          "installment": 3509,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -196,13 +184,13 @@
           "available": true
         },
         {
-          "name": "175/70R13 82T KELLY EDGE TOURING 2 SL (117808)",
-          "sku": "117808",
-          "url": "https://libercar.com.br/produto/175-70r13-82t-kelly-edge-touring-2-sl-117808/",
-          "price": 25824,
+          "name": "175/65R14 86H KELLY EDGE TOURING 2 SL (118299)",
+          "sku": "118299",
+          "url": "https://libercar.com.br/produto/175-65r14-86h-kelly-edge-touring-2-sl-118299/",
+          "price": 27812,
           "payment": "Pix",
           "installments": 8,
-          "installment": 3509,
+          "installment": 3779,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -568,18 +556,6 @@
           "available": true
         },
         {
-          "name": "195/55R16 91V EAGLE TOURING XL FP BC70 (141271)",
-          "sku": "141271",
-          "url": "https://libercar.com.br/produto/195-55r16-91v-eagle-touring-xl-fp-bc70-141271/",
-          "price": 51327,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 6974,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "185/70R14 88H EFFICIENTGRIP PERFORMANCE SL (107830)",
           "sku": "107830",
           "url": "https://libercar.com.br/produto/pneu-185-70r14-efficientgrip-performance-88-h/",
@@ -784,6 +760,18 @@
           "available": true
         },
         {
+          "name": "205/60R16 92H WRANGLER TERRITORY HT BC70 (140922)",
+          "sku": "140922",
+          "url": "https://libercar.com.br/produto/205-60r16-92h-wrangler-territory-ht-bc70-140922/",
+          "price": 62744,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 8525,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
           "name": "195/60R16 89H EAGLE TOURING (111172)",
           "sku": "111172",
           "url": "https://libercar.com.br/produto/195-60r16-89h-eagle-touring-111172/",
@@ -875,18 +863,6 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 9350,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
-          "name": "205/60R16 92H WRANGLER TERRITORY HT BC70 (140922)",
-          "sku": "140922",
-          "url": "https://libercar.com.br/produto/205-60r16-92h-wrangler-territory-ht-bc70-140922/",
-          "price": 62744,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 8525,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -1115,6 +1091,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 12124,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "265/65R17 112H WRANGLER WORKHORSE AT SL (111438)",
+          "sku": "111438",
+          "url": "https://libercar.com.br/produto/pneu-265-65r17-wrangler-workhorse-at-112-h/",
+          "price": 92276,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 12538,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -1566,7 +1554,7 @@
         {
           "name": "235/60R18 107V EFFICIENTGRIP SUV XL (109237)",
           "sku": "109237",
-          "url": "https://libercar.com.br/produtos/page/11/",
+          "url": "https://libercar.com.br/produtos/page/10/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -1710,7 +1698,7 @@
         {
           "name": "245/40R17 91W EXCELLENCE ROF SL TL (102769)",
           "sku": "102769",
-          "url": "https://libercar.com.br/produtos/page/12/",
+          "url": "https://libercar.com.br/produtos/page/11/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -1854,7 +1842,7 @@
         {
           "name": "265/40ZR19 98Y EAGLE F1 ASYMMETRIC 2 (108309)",
           "sku": "108309",
-          "url": "https://libercar.com.br/produtos/page/13/",
+          "url": "https://libercar.com.br/produtos/page/12/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -1998,7 +1986,7 @@
         {
           "name": "205/40R17 84W KELLY EDGE SPORT XL (108737)",
           "sku": "108737",
-          "url": "https://libercar.com.br/produtos/page/14/",
+          "url": "https://libercar.com.br/produtos/page/13/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -2142,7 +2130,7 @@
         {
           "name": "245/50R20 105V EAGLE F1 ASYMMETRIC 3 SUV J XL FP(110423)",
           "sku": "110423",
-          "url": "https://libercar.com.br/produtos/page/15/",
+          "url": "https://libercar.com.br/produtos/page/14/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -2286,7 +2274,7 @@
         {
           "name": "265/75R16 123Q WRANGLER MT/R W/KEVLAR BLS LT (104555)",
           "sku": "104555",
-          "url": "https://libercar.com.br/produtos/page/16/",
+          "url": "https://libercar.com.br/produtos/page/15/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -2430,7 +2418,7 @@
         {
           "name": "305/30ZR21 104Y EAGLE F1 ASYMMETRIC 3 XL (110311)",
           "sku": "110311",
-          "url": "https://libercar.com.br/produtos/page/17/",
+          "url": "https://libercar.com.br/produtos/page/16/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -2574,7 +2562,7 @@
         {
           "name": "255/70R18 116Q WRANGLER DURATRAC (110714)",
           "sku": "110714",
-          "url": "https://libercar.com.br/produtos/page/18/",
+          "url": "https://libercar.com.br/produtos/page/17/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -2755,6 +2743,18 @@
           "name": "225/50R17 94W FALKEN ZE914 (101322)",
           "sku": "101322",
           "url": "https://libercar.com.br/produtos/page/19/",
+          "price": 48576,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 6600,
+          "quantity": 1,
+          "category": "pneu",
+          "available": false
+        },
+        {
+          "name": "195/55R16 91V EAGLE TOURING XL FP BC70 (141271)",
+          "sku": "141271",
+          "url": "https://libercar.com.br/produto/195-55r16-91v-eagle-touring-xl-fp-bc70-141271/",
           "price": 48576,
           "payment": "Pix",
           "installments": 8,

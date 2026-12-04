@@ -51,7 +51,7 @@ jobs:
         run: |
           mkdir -p public/.github/workflows
           cp .github/workflows/deploy-pages.yml public/.github/workflows/deploy-pages.yml
-          git fetch origin gh-pages
+          git fetch origin gh-pages:refs/remotes/origin/gh-pages
           git worktree add "$PAGES_DIR" origin/gh-pages
           rsync -a --delete --exclude='.git/' public/ "$PAGES_DIR/"
           git -C "$PAGES_DIR" add --all

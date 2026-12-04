@@ -54,7 +54,7 @@ jobs:
           git fetch origin gh-pages:refs/remotes/origin/gh-pages
           git worktree add "$PAGES_DIR" origin/gh-pages
           # Em worktrees, .git é um arquivo, não uma pasta. Preserve-o ao limpar a cópia.
-  rsync -a --delete --exclude='/.git' public/ "$PAGES_DIR/"
+          rsync -a --delete --exclude='/.git' public/ "$PAGES_DIR/"
           git -C "$PAGES_DIR" add --all
           if ! git -C "$PAGES_DIR" diff --cached --quiet; then
             git -C "$PAGES_DIR" config user.name 'github-actions[bot]'

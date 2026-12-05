@@ -2,14 +2,14 @@
   "stores": {
     "mr": {
       "status": "unavailable",
-      "attempted": "2026-12-04T18:05:32.395Z",
+      "attempted": "2026-12-05T02:55:09.928Z",
       "checked": null,
       "items": []
     },
     "oleo": {
       "status": "ok",
-      "checked": "2026-12-04T18:05:32.395Z",
-      "attempted": "2026-12-04T18:05:32.395Z",
+      "checked": "2026-12-05T02:55:09.928Z",
+      "attempted": "2026-12-05T02:55:09.928Z",
       "items": [
         {
           "name": "Pneu Firestone F700 175/65 R14",
@@ -132,8 +132,8 @@
     },
     "libercar": {
       "status": "ok",
-      "checked": "2026-12-04T18:05:32.395Z",
-      "attempted": "2026-12-04T18:05:32.395Z",
+      "checked": "2026-12-05T02:55:09.928Z",
+      "attempted": "2026-12-05T02:55:09.928Z",
       "items": [
         {
           "name": "PNEU 255/50R19 EAGLE F1 ASYMMETRIC SUV 107 Y",
@@ -220,18 +220,6 @@
           "available": true
         },
         {
-          "name": "165/70R13 83T ASSURANCE MAXLIFE XL (110375)",
-          "sku": "110375",
-          "url": "https://libercar.com.br/produto/165-70r13-83t-assurance-maxlife-xl-110375/",
-          "price": 34040,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 4625,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "205/55R16 91V KELLY EDGE SPORT 2 SL (117785)",
           "sku": "117785",
           "url": "https://libercar.com.br/produto/pneu-205-55r16-edge-sport-91-v/",
@@ -280,6 +268,18 @@
           "available": true
         },
         {
+          "name": "165/70R13 83T ASSURANCE MAXLIFE XL (110375)",
+          "sku": "110375",
+          "url": "https://libercar.com.br/produto/165-70r13-83t-assurance-maxlife-xl-110375/",
+          "price": 34040,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 4625,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
           "name": "185/60R15 EDGE SPORT 2 88H XL FE73 (141457)",
           "sku": "141457",
           "url": "https://libercar.com.br/produto/185-60r15-edge-sport-2-88h-xl-fe73-141457/",
@@ -311,18 +311,6 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 5338,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
-          "name": "195/55R15 85H KELLY EDGE SPORT 2 SL (117831)",
-          "sku": "117831",
-          "url": "https://libercar.com.br/produto/pneu-195-55r15-edge-sport-2-85-h/",
-          "price": 39744,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 5400,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -383,6 +371,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 5288,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "195/55R15 85H KELLY EDGE SPORT 2 SL (117831)",
+          "sku": "117831",
+          "url": "https://libercar.com.br/produto/pneu-195-55r15-edge-sport-2-85-h/",
+          "price": 39744,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 5400,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -532,18 +532,6 @@
           "available": true
         },
         {
-          "name": "195/60R15 88V EFFICIENTGRIP PERFORMANCE (107236)",
-          "sku": "107236",
-          "url": "https://libercar.com.br/produto/195-60r15-88v-efficientgrip-performance-107236/",
-          "price": 49220,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 6688,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "195/50R15 EDGE SPORT 2 82V SL",
           "sku": "118330",
           "url": "https://libercar.com.br/produto/195-50r15-edge-sport-2-82v-sl/",
@@ -611,6 +599,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 7200,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "195/60R15 88V EFFICIENTGRIP PERFORMANCE (107236)",
+          "sku": "107236",
+          "url": "https://libercar.com.br/produto/195-60r15-88v-efficientgrip-performance-107236/",
+          "price": 49220,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 6688,
           "quantity": 1,
           "category": "pneu",
           "available": true

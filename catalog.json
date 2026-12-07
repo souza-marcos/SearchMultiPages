@@ -2,14 +2,14 @@
   "stores": {
     "mr": {
       "status": "unavailable",
-      "attempted": "2026-12-07T02:34:14.422Z",
+      "attempted": "2026-12-07T22:52:23.354Z",
       "checked": null,
       "items": []
     },
     "oleo": {
       "status": "ok",
-      "checked": "2026-12-07T02:34:14.422Z",
-      "attempted": "2026-12-07T02:34:14.422Z",
+      "checked": "2026-12-07T22:52:23.354Z",
+      "attempted": "2026-12-07T22:52:23.354Z",
       "items": [
         {
           "name": "Pneu Firestone F700 175/65 R14",
@@ -132,8 +132,8 @@
     },
     "libercar": {
       "status": "ok",
-      "checked": "2026-12-07T02:34:14.422Z",
-      "attempted": "2026-12-07T02:34:14.422Z",
+      "checked": "2026-12-07T22:52:23.354Z",
+      "attempted": "2026-12-07T22:52:23.354Z",
       "items": [
         {
           "name": "PNEU 255/50R19 EAGLE F1 ASYMMETRIC SUV 107 Y",
@@ -172,18 +172,6 @@
           "available": true
         },
         {
-          "name": "175/65R14 86H KELLY EDGE TOURING 2 SL (118299)",
-          "sku": "118299",
-          "url": "https://libercar.com.br/produto/175-65r14-86h-kelly-edge-touring-2-sl-118299/",
-          "price": 27812,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 3779,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "165/70R13 83T KELLY EDGE TOURING 2 SL (117809)",
           "sku": "117809",
           "url": "https://libercar.com.br/produto/165-70r13-83t-kelly-edge-touring-2-sl-117809/",
@@ -191,6 +179,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 4025,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "175/65R14 86H KELLY EDGE TOURING 2 SL (118299)",
+          "sku": "118299",
+          "url": "https://libercar.com.br/produto/175-65r14-86h-kelly-edge-touring-2-sl-118299/",
+          "price": 27812,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 3779,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -227,18 +227,6 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 4625,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
-          "name": "205/55R16 91V KELLY EDGE SPORT 2 SL (117785)",
-          "sku": "117785",
-          "url": "https://libercar.com.br/produto/pneu-205-55r16-edge-sport-91-v/",
-          "price": 36754,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 4994,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -383,6 +371,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 5575,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "205/55R16 91V KELLY EDGE SPORT 2 SL (117785)",
+          "sku": "117785",
+          "url": "https://libercar.com.br/produto/pneu-205-55r16-edge-sport-91-v/",
+          "price": 36754,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 4994,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -1012,18 +1012,6 @@
           "available": true
         },
         {
-          "name": "215/45R18 EAGLE F1 ASYMMETRIC 6 (117935) (141166)",
-          "sku": "117935",
-          "url": "https://libercar.com.br/produto/215-45r18-eagle-f1-asymmetric-6-93v-xl/",
-          "price": 81696,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 11100,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "265/60R18 110T WRANGLER TERRITORY HT SL AC71 (118222) (142045)",
           "sku": "142045",
           "url": "https://libercar.com.br/produto/265-60r18-110t-wrangler-territory-ht-sl-ac71-118222-142045/",
@@ -1566,7 +1554,7 @@
         {
           "name": "245/65R17 111H WRANGLER SUV (108358)",
           "sku": "108358",
-          "url": "https://libercar.com.br/produtos/page/11/",
+          "url": "https://libercar.com.br/produtos/page/10/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -1710,7 +1698,7 @@
         {
           "name": "245/40R18 97Y EAGLE F1 ASYMMETRIC 3 XL (108308)",
           "sku": "108308",
-          "url": "https://libercar.com.br/produtos/page/12/",
+          "url": "https://libercar.com.br/produtos/page/11/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -1854,7 +1842,7 @@
         {
           "name": "265/45ZR18 101Y EAGLE F1 ASYMMETRIC 2 (107837)",
           "sku": "107837",
-          "url": "https://libercar.com.br/produtos/page/13/",
+          "url": "https://libercar.com.br/produtos/page/12/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -1998,7 +1986,7 @@
         {
           "name": "215/55R18 99V EFFICIENTGRIP SUV (108763)",
           "sku": "108763",
-          "url": "https://libercar.com.br/produtos/page/14/",
+          "url": "https://libercar.com.br/produtos/page/13/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -2142,7 +2130,7 @@
         {
           "name": "255/35R20 97Y EAGLE F1 ASYMMETRIC 3 XL (108957)",
           "sku": "108957",
-          "url": "https://libercar.com.br/produtos/page/15/",
+          "url": "https://libercar.com.br/produtos/page/14/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -2286,7 +2274,7 @@
         {
           "name": "275/30R19 96Y EAGLE F1 ASYMMETRIC XL TL (106922)",
           "sku": "106922",
-          "url": "https://libercar.com.br/produtos/page/16/",
+          "url": "https://libercar.com.br/produtos/page/15/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -2430,7 +2418,7 @@
         {
           "name": "31X10.50R15LT 109S WRANGLER ALL-TERRAIN ADVENTURE C (108595)",
           "sku": "108595",
-          "url": "https://libercar.com.br/produtos/page/17/",
+          "url": "https://libercar.com.br/produtos/page/16/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -2574,7 +2562,7 @@
         {
           "name": "245/45R18 100Y EAGLE F1 ASYMMETRIC 3 (110319)",
           "sku": "110319",
-          "url": "https://libercar.com.br/produtos/page/18/",
+          "url": "https://libercar.com.br/produtos/page/17/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -3006,7 +2994,7 @@
         {
           "name": "255/70R16 115T WRANGLER ARMORTRAC D (107472)",
           "sku": "107472",
-          "url": "https://libercar.com.br/produtos/page/21/",
+          "url": "https://libercar.com.br/produtos/page/20/",
           "price": 73158,
           "payment": "Pix",
           "installments": 8,
@@ -3083,6 +3071,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 11098,
+          "quantity": 1,
+          "category": "pneu",
+          "available": false
+        },
+        {
+          "name": "215/45R18 EAGLE F1 ASYMMETRIC 6 (117935) (141166)",
+          "sku": "117935",
+          "url": "https://libercar.com.br/produto/215-45r18-eagle-f1-asymmetric-6-93v-xl/",
+          "price": 81696,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 11100,
           "quantity": 1,
           "category": "pneu",
           "available": false

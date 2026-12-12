@@ -2,14 +2,14 @@
   "stores": {
     "mr": {
       "status": "unavailable",
-      "attempted": "2026-12-11T02:38:57.329Z",
+      "attempted": "2026-12-12T02:29:55.376Z",
       "checked": null,
       "items": []
     },
     "oleo": {
       "status": "ok",
-      "checked": "2026-12-11T02:38:57.329Z",
-      "attempted": "2026-12-11T02:38:57.329Z",
+      "checked": "2026-12-12T02:29:55.376Z",
+      "attempted": "2026-12-12T02:29:55.376Z",
       "items": [
         {
           "name": "Pneu Firestone F700 175/65 R14",
@@ -132,8 +132,8 @@
     },
     "libercar": {
       "status": "ok",
-      "checked": "2026-12-11T02:38:57.329Z",
-      "attempted": "2026-12-11T02:38:57.329Z",
+      "checked": "2026-12-12T02:29:55.376Z",
+      "attempted": "2026-12-12T02:29:55.376Z",
       "items": [
         {
           "name": "PNEU 255/50R19 EAGLE F1 ASYMMETRIC SUV 107 Y",
@@ -196,18 +196,6 @@
           "available": true
         },
         {
-          "name": "165/70R14 85T ASSURANCE MAXLIFE XL (110376)",
-          "sku": "110376",
-          "url": "https://libercar.com.br/produto/pneu-165-70r14-assurance-maxlife-85-t/",
-          "price": 34224,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 4650,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "175/65R14 86H ASSURANCE MAXLIFE XL (110372)",
           "sku": "110372",
           "url": "https://libercar.com.br/produto/175-65r14-86h-assurance-maxlife-xl-110372/",
@@ -215,6 +203,30 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 4500,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "175/70R13 82T ASSURANCE MAXLIFE SL (110371)",
+          "sku": "110371",
+          "url": "https://libercar.com.br/produto/175-70r13-82t-assurance-maxlife-sl-110371/",
+          "price": 33212,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 4513,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "165/70R14 85T ASSURANCE MAXLIFE XL (110376)",
+          "sku": "110376",
+          "url": "https://libercar.com.br/produto/pneu-165-70r14-assurance-maxlife-85-t/",
+          "price": 34224,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 4650,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -244,18 +256,6 @@
           "available": true
         },
         {
-          "name": "175/70R13 82T ASSURANCE MAXLIFE SL (110371)",
-          "sku": "110371",
-          "url": "https://libercar.com.br/produto/175-70r13-82t-assurance-maxlife-sl-110371/",
-          "price": 33212,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 4513,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "165/70R13 83T ASSURANCE MAXLIFE XL (110375)",
           "sku": "110375",
           "url": "https://libercar.com.br/produto/165-70r13-83t-assurance-maxlife-xl-110375/",
@@ -275,6 +275,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 5175,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "175/70R14 88T ASSURANCE MAXLIFE XL (110373)",
+          "sku": "110373",
+          "url": "https://libercar.com.br/produto/175-70r14-88t-assurance-maxlife-xl-110373/",
+          "price": 38180,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 5188,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -376,18 +388,6 @@
           "available": true
         },
         {
-          "name": "175/70R14 88T ASSURANCE MAXLIFE XL (110373)",
-          "sku": "110373",
-          "url": "https://libercar.com.br/produto/175-70r14-88t-assurance-maxlife-xl-110373/",
-          "price": 38180,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 5188,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "205/55R16 WRANGLER TERRITORY AT 91H (118317)",
           "sku": "118317",
           "url": "https://libercar.com.br/produto/205-55r16-wrangler-territory-at-91h-sl/",
@@ -400,25 +400,13 @@
           "available": true
         },
         {
-          "name": "185/65R15 EAGLE TOURING 88H SL (118004) (141823)",
-          "sku": "118004",
-          "url": "https://libercar.com.br/produto/185-65r15-eagle-touring-88h-sl-118004-141823/",
-          "price": 41676,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 5663,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "205/55R16 91V EAGLE SPORT 2 SL (111418)",
           "sku": "111418",
           "url": "https://libercar.com.br/produto/pneu-205-55r16-eagle-sport-2-91-v/",
-          "price": 41952,
+          "price": 42826,
           "payment": "Pix",
           "installments": 8,
-          "installment": 5700,
+          "installment": 5819,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -443,6 +431,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 6050,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "195/55R15 85H EAGLE SPORT 2 SL (111462)",
+          "sku": "111462",
+          "url": "https://libercar.com.br/produto/195-55r15-85h-eagle-sport-2-sl-111462/",
+          "price": 46175,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 6274,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -484,18 +484,6 @@
           "available": true
         },
         {
-          "name": "195/55R15 85H EAGLE SPORT 2 SL (111462)",
-          "sku": "111462",
-          "url": "https://libercar.com.br/produto/195-55r15-85h-eagle-sport-2-sl-111462/",
-          "price": 46175,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 6274,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "195/65R15 91V EAGLE SPORT 2 SL (111469)",
           "sku": "111469",
           "url": "https://libercar.com.br/produto/195-65r15-91v-eagle-sport-2-sl-111469-3/",
@@ -503,18 +491,6 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 6413,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
-          "name": "195/60R15 88V EFFICIENTGRIP PERFORMANCE (107236)",
-          "sku": "107236",
-          "url": "https://libercar.com.br/produto/195-60r15-88v-efficientgrip-performance-107236/",
-          "price": 48944,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 6650,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -551,6 +527,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 6886,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "185/65R15 EAGLE TOURING 88H SL (118004) (141823)",
+          "sku": "118004",
+          "url": "https://libercar.com.br/produto/185-65r15-eagle-touring-88h-sl-118004-141823/",
+          "price": 41676,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 5663,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -599,6 +587,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 6919,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "195/60R15 88V EFFICIENTGRIP PERFORMANCE (107236)",
+          "sku": "107236",
+          "url": "https://libercar.com.br/produto/195-60r15-88v-efficientgrip-performance-107236/",
+          "price": 48944,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 6650,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -748,30 +748,6 @@
           "available": true
         },
         {
-          "name": "215/50R17 91V EFFICIENTGRIP PERFORMANCE (118094)",
-          "sku": "118094",
-          "url": "https://libercar.com.br/produto/215-50r17-91v-efficientgrip-performance-118094/",
-          "price": 64216,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 8725,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
-          "name": "205/70R15 96T WRANGLER FORTITUDE (110751)",
-          "sku": "110751",
-          "url": "https://libercar.com.br/produto/pneu-205-70r15-wrangler-fortitude-96-t/",
-          "price": 66056,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 8975,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "215/55R17 94V EFFICIENTGRIP SUV (110515) (140923)",
           "sku": "140923",
           "url": "https://libercar.com.br/produto/215-55r17-94v-efficientgrip-suv-110515-140923/",
@@ -904,6 +880,18 @@
           "available": true
         },
         {
+          "name": "205/70R15 96T WRANGLER FORTITUDE (110751)",
+          "sku": "110751",
+          "url": "https://libercar.com.br/produto/pneu-205-70r15-wrangler-fortitude-96-t/",
+          "price": 70840,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 9625,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
           "name": "235/60R16 100H KELLY EDGE SUV 2 (117838)",
           "sku": "117838",
           "url": "https://libercar.com.br/produto/pneu-235-60r16-kelly-edge-suv-2-100-h/",
@@ -988,18 +976,6 @@
           "available": true
         },
         {
-          "name": "215/45R17 91V EFFICIENTGRIP PERFORMANCE XL (108701)",
-          "sku": "108701",
-          "url": "https://libercar.com.br/produto/pneu-215-45r17-efficientgrip-performance-91-v/",
-          "price": 80500,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 10938,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "225/70R15C 112/110R D G-32 CARGO MARATHON 2 (109647)",
           "sku": "109647",
           "url": "https://libercar.com.br/produto/pneu-225-70r15-cargo-marathon-2-112-110-r/",
@@ -1019,6 +995,30 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 11050,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "215/45R17 91V EFFICIENTGRIP PERFORMANCE XL (108701)",
+          "sku": "108701",
+          "url": "https://libercar.com.br/produto/pneu-215-45r17-efficientgrip-performance-91-v/",
+          "price": 83904,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 11400,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "265/60R18 110H SL CC74 WRANGLER FORTITUDE HT (110755)",
+          "sku": "110755",
+          "url": "https://libercar.com.br/produto/pneu-265-60r18-wrangler-fortitude-110-h/",
+          "price": 86940,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 11813,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -1108,13 +1108,13 @@
           "available": true
         },
         {
-          "name": "235/60R18 103V WRANGLER FORTITUDE HT SL (110741)",
-          "sku": "110741",
-          "url": "https://libercar.com.br/produto/pneu-235-60r18-wrangler-fortitude-103-v/",
-          "price": 96968,
+          "name": "215/50R17 91V EFFICIENTGRIP PERFORMANCE (118094)",
+          "sku": "118094",
+          "url": "https://libercar.com.br/produto/215-50r17-91v-efficientgrip-performance-118094/",
+          "price": 64216,
           "payment": "Pix",
           "installments": 8,
-          "installment": 13175,
+          "installment": 8725,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -1183,10 +1183,22 @@
           "name": "225/75R16C 118/116R E G-32 CARGO MARATHON 2 (109640)",
           "sku": "109640",
           "url": "https://libercar.com.br/produto/pneu-225-75r16-cargo-marathon-2-118-116-r/",
-          "price": 107254,
+          "price": 103684,
           "payment": "Pix",
           "installments": 8,
-          "installment": 14573,
+          "installment": 14088,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "235/60R18 103V WRANGLER FORTITUDE HT SL (110741)",
+          "sku": "110741",
+          "url": "https://libercar.com.br/produto/pneu-235-60r18-wrangler-fortitude-103-v/",
+          "price": 104402,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 14185,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -1199,18 +1211,6 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 15834,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
-          "name": "265/65R17 112H WRANGLER FORTITUDE HT SL (110747)",
-          "sku": "110747",
-          "url": "https://libercar.com.br/produto/pneu-265-65r17-wrangler-fortitude-112-h/",
-          "price": 105340,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 14313,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -1336,13 +1336,13 @@
           "available": true
         },
         {
-          "name": "265/60R18 110H SL CC74 WRANGLER FORTITUDE HT (110755)",
-          "sku": "110755",
-          "url": "https://libercar.com.br/produto/pneu-265-60r18-wrangler-fortitude-110-h/",
-          "price": 86940,
+          "name": "265/65R17 112H WRANGLER FORTITUDE HT SL (110747)",
+          "sku": "110747",
+          "url": "https://libercar.com.br/produto/pneu-265-65r17-wrangler-fortitude-112-h/",
+          "price": 117163,
           "payment": "Pix",
           "installments": 8,
-          "installment": 11813,
+          "installment": 15919,
           "quantity": 1,
           "category": "pneu",
           "available": true

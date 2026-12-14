@@ -2,14 +2,14 @@
   "stores": {
     "mr": {
       "status": "unavailable",
-      "attempted": "2026-12-13T01:11:34.835Z",
+      "attempted": "2026-12-14T00:55:44.589Z",
       "checked": null,
       "items": []
     },
     "oleo": {
       "status": "ok",
-      "checked": "2026-12-13T01:11:34.835Z",
-      "attempted": "2026-12-13T01:11:34.835Z",
+      "checked": "2026-12-14T00:55:44.589Z",
+      "attempted": "2026-12-14T00:55:44.589Z",
       "items": [
         {
           "name": "Pneu Firestone F700 175/65 R14",
@@ -132,8 +132,8 @@
     },
     "libercar": {
       "status": "ok",
-      "checked": "2026-12-13T01:11:34.835Z",
-      "attempted": "2026-12-13T01:11:34.835Z",
+      "checked": "2026-12-14T00:55:44.589Z",
+      "attempted": "2026-12-14T00:55:44.589Z",
       "items": [
         {
           "name": "PNEU 255/50R19 EAGLE F1 ASYMMETRIC SUV 107 Y",
@@ -724,6 +724,18 @@
           "available": true
         },
         {
+          "name": "205/60R16 92H WRANGLER TERRITORY HT BC70 (140922)",
+          "sku": "140922",
+          "url": "https://libercar.com.br/produto/205-60r16-92h-wrangler-territory-ht-bc70-140922/",
+          "price": 62744,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 8525,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
           "name": "185/55R16 83V EFFICIENTGRIP PERFORMANCE (108798)",
           "sku": "108798",
           "url": "https://libercar.com.br/produto/185-55r16-83v-efficientgrip-performance-108798/",
@@ -839,18 +851,6 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 9375,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
-          "name": "205/60R16 92H WRANGLER TERRITORY HT BC70 (140922)",
-          "sku": "140922",
-          "url": "https://libercar.com.br/produto/205-60r16-92h-wrangler-territory-ht-bc70-140922/",
-          "price": 62744,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 8525,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -1408,18 +1408,6 @@
           "available": true
         },
         {
-          "name": "265/65R17 112T WRANGLER AT ADVENTURE OWL (109933)",
-          "sku": "109933",
-          "url": "https://libercar.com.br/produto/pneu-265-65r17-wrangler-all-terrain-adventure-112-t/",
-          "price": 135332,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 18388,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "255/55R19 111V EFFICIENTGRIP SUV XL (107892)",
           "sku": "107892",
           "url": "https://libercar.com.br/produto/255-55r19-111v-efficientgrip-suv-xl-107892/",
@@ -1427,6 +1415,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 19238,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "265/65R17 112T WRANGLER AT ADVENTURE OWL (109933)",
+          "sku": "109933",
+          "url": "https://libercar.com.br/produto/pneu-265-65r17-wrangler-all-terrain-adventure-112-t/",
+          "price": 150449,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 20442,
           "quantity": 1,
           "category": "pneu",
           "available": true

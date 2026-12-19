@@ -2,14 +2,14 @@
   "stores": {
     "mr": {
       "status": "unavailable",
-      "attempted": "2026-12-19T00:30:24.663Z",
+      "attempted": "2026-12-19T15:00:12.512Z",
       "checked": null,
       "items": []
     },
     "oleo": {
       "status": "ok",
-      "checked": "2026-12-19T00:30:24.663Z",
-      "attempted": "2026-12-19T00:30:24.663Z",
+      "checked": "2026-12-19T15:00:12.512Z",
+      "attempted": "2026-12-19T15:00:12.512Z",
       "items": [
         {
           "name": "Pneu Firestone F700 175/65 R14",
@@ -132,8 +132,8 @@
     },
     "libercar": {
       "status": "ok",
-      "checked": "2026-12-19T00:30:24.663Z",
-      "attempted": "2026-12-19T00:30:24.663Z",
+      "checked": "2026-12-19T15:00:12.512Z",
+      "attempted": "2026-12-19T15:00:12.512Z",
       "items": [
         {
           "name": "PNEU 255/50R19 EAGLE F1 ASYMMETRIC SUV 107 Y",
@@ -160,18 +160,6 @@
           "available": true
         },
         {
-          "name": "175/70R13 82T KELLY EDGE TOURING 2 SL (117808)",
-          "sku": "117808",
-          "url": "https://libercar.com.br/produto/175-70r13-82t-kelly-edge-touring-2-sl-117808/",
-          "price": 26772,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 3638,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "165/70R13 83T KELLY EDGE TOURING 2 SL (117809)",
           "sku": "117809",
           "url": "https://libercar.com.br/produto/165-70r13-83t-kelly-edge-touring-2-sl-117809/",
@@ -184,6 +172,18 @@
           "available": true
         },
         {
+          "name": "175/70R13 82T KELLY EDGE TOURING 2 SL (117808)",
+          "sku": "117808",
+          "url": "https://libercar.com.br/produto/175-70r13-82t-kelly-edge-touring-2-sl-117808/",
+          "price": 26772,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 3638,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
           "name": "175/65R14 86H KELLY EDGE TOURING 2 SL (118299)",
           "sku": "118299",
           "url": "https://libercar.com.br/produto/175-65r14-86h-kelly-edge-touring-2-sl-118299/",
@@ -191,18 +191,6 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 3988,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
-          "name": "175/70R13 82T ASSURANCE MAXLIFE SL (110371)",
-          "sku": "110371",
-          "url": "https://libercar.com.br/produto/175-70r13-82t-assurance-maxlife-sl-110371/",
-          "price": 31832,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 4325,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -280,6 +268,18 @@
           "available": true
         },
         {
+          "name": "165/70R13 83T ASSURANCE MAXLIFE XL (110375)",
+          "sku": "110375",
+          "url": "https://libercar.com.br/produto/165-70r13-83t-assurance-maxlife-xl-110375/",
+          "price": 36800,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 5000,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
           "name": "205/55R16 91V KELLY EDGE SPORT 2 SL (117785)",
           "sku": "117785",
           "url": "https://libercar.com.br/produto/pneu-205-55r16-edge-sport-91-v/",
@@ -299,6 +299,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 5713,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "175/70R13 82T ASSURANCE MAXLIFE SL (110371)",
+          "sku": "110371",
+          "url": "https://libercar.com.br/produto/175-70r13-82t-assurance-maxlife-sl-110371/",
+          "price": 31832,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 4325,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -388,18 +400,6 @@
           "available": true
         },
         {
-          "name": "185/60R15 88H EAGLE SPORT 2 XL (111463)",
-          "sku": "111463",
-          "url": "https://libercar.com.br/produto/185-60r15-88h-eagle-sport-2-xl-111463-2/",
-          "price": 45057,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 6122,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "195/60R15 88V KELLY EDGE SPORT SL (117821)",
           "sku": "117821",
           "url": "https://libercar.com.br/produto/pneu-195-60r15-edge-sport-88-v/",
@@ -448,9 +448,9 @@
           "available": true
         },
         {
-          "name": "185/65R15 EAGLE TOURING 88H SL (118004) (141823)",
-          "sku": "118004",
-          "url": "https://libercar.com.br/produto/185-65r15-eagle-touring-88h-sl-118004-141823/",
+          "name": "195/65R15 91V EAGLE SPORT 2 SL (111469)",
+          "sku": "111469",
+          "url": "https://libercar.com.br/produto/195-65r15-91v-eagle-sport-2-sl-111469-3/",
           "price": 43332,
           "payment": "Pix",
           "installments": 8,
@@ -460,13 +460,13 @@
           "available": true
         },
         {
-          "name": "195/65R15 91V EAGLE SPORT 2 SL (111469)",
-          "sku": "111469",
-          "url": "https://libercar.com.br/produto/195-65r15-91v-eagle-sport-2-sl-111469-3/",
-          "price": 43332,
+          "name": "185/60R15 88H EAGLE SPORT 2 XL (111463)",
+          "sku": "111463",
+          "url": "https://libercar.com.br/produto/185-60r15-88h-eagle-sport-2-xl-111463-2/",
+          "price": 45057,
           "payment": "Pix",
           "installments": 8,
-          "installment": 5888,
+          "installment": 6122,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -575,6 +575,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 6886,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "185/65R15 EAGLE TOURING 88H SL (118004) (141823)",
+          "sku": "118004",
+          "url": "https://libercar.com.br/produto/185-65r15-eagle-touring-88h-sl-118004-141823/",
+          "price": 43332,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 5888,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -1156,18 +1168,6 @@
           "available": true
         },
         {
-          "name": "265/65R17 112H WRANGLER FORTITUDE HT SL (110747)",
-          "sku": "110747",
-          "url": "https://libercar.com.br/produto/pneu-265-65r17-wrangler-fortitude-112-h/",
-          "price": 98992,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 13450,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "235/75R15 109S WRANGLER WORKHORSE XL (111431)",
           "sku": "111431",
           "url": "https://libercar.com.br/produto/pneu-235-75r15-wrangler-workhorse-at-109-s/",
@@ -1343,6 +1343,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 15275,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "265/65R17 112H WRANGLER FORTITUDE HT SL (110747)",
+          "sku": "110747",
+          "url": "https://libercar.com.br/produto/pneu-265-65r17-wrangler-fortitude-112-h/",
+          "price": 98992,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 13450,
           "quantity": 1,
           "category": "pneu",
           "available": true

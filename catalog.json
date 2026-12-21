@@ -2,14 +2,14 @@
   "stores": {
     "mr": {
       "status": "unavailable",
-      "attempted": "2026-12-20T15:15:47.885Z",
+      "attempted": "2026-12-21T00:24:37.947Z",
       "checked": null,
       "items": []
     },
     "oleo": {
-      "status": "ok",
+      "status": "unavailable",
+      "attempted": "2026-12-21T00:24:37.947Z",
       "checked": "2026-12-20T15:15:47.885Z",
-      "attempted": "2026-12-20T15:15:47.885Z",
       "items": [
         {
           "name": "Pneu Firestone F700 175/65 R14",
@@ -132,8 +132,8 @@
     },
     "libercar": {
       "status": "ok",
-      "checked": "2026-12-20T15:15:47.885Z",
-      "attempted": "2026-12-20T15:15:47.885Z",
+      "checked": "2026-12-21T00:24:37.947Z",
+      "attempted": "2026-12-21T00:24:37.947Z",
       "items": [
         {
           "name": "PNEU 255/50R19 EAGLE F1 ASYMMETRIC SUV 107 Y",
@@ -343,10 +343,10 @@
           "name": "185/60R15 EDGE SPORT 2 88H XL FE73 (141457)",
           "sku": "141457",
           "url": "https://libercar.com.br/produto/185-60r15-edge-sport-2-88h-xl-fe73-141457/",
-          "price": 39703,
+          "price": 39744,
           "payment": "Pix",
           "installments": 8,
-          "installment": 5394,
+          "installment": 5400,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -371,6 +371,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 5450,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "205/55R16 91V EAGLE SPORT 2 SL (111418)",
+          "sku": "111418",
+          "url": "https://libercar.com.br/produto/pneu-205-55r16-eagle-sport-2-91-v/",
+          "price": 40204,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 5463,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -431,30 +443,6 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 5800,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
-          "name": "205/55R16 91V EAGLE SPORT 2 SL (111418)",
-          "sku": "111418",
-          "url": "https://libercar.com.br/produto/pneu-205-55r16-eagle-sport-2-91-v/",
-          "price": 40204,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 5463,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
-          "name": "185/70R14 88H EFFICIENTGRIP PERFORMANCE SL (107830)",
-          "sku": "107830",
-          "url": "https://libercar.com.br/produto/pneu-185-70r14-efficientgrip-performance-88-h/",
-          "price": 43332,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 5888,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -575,6 +563,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 6886,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "185/70R14 88H EFFICIENTGRIP PERFORMANCE SL (107830)",
+          "sku": "107830",
+          "url": "https://libercar.com.br/produto/pneu-185-70r14-efficientgrip-performance-88-h/",
+          "price": 43332,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 5888,
           "quantity": 1,
           "category": "pneu",
           "available": true

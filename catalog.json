@@ -2,14 +2,14 @@
   "stores": {
     "mr": {
       "status": "unavailable",
-      "attempted": "2026-12-21T18:57:59.549Z",
+      "attempted": "2026-12-22T02:40:41.552Z",
       "checked": null,
       "items": []
     },
     "oleo": {
       "status": "ok",
-      "checked": "2026-12-21T18:57:59.549Z",
-      "attempted": "2026-12-21T18:57:59.549Z",
+      "checked": "2026-12-22T02:40:41.552Z",
+      "attempted": "2026-12-22T02:40:41.552Z",
       "items": [
         {
           "name": "Pneu Firestone F700 175/65 R14",
@@ -132,8 +132,8 @@
     },
     "libercar": {
       "status": "ok",
-      "checked": "2026-12-21T18:57:59.549Z",
-      "attempted": "2026-12-21T18:57:59.549Z",
+      "checked": "2026-12-22T02:40:41.552Z",
+      "attempted": "2026-12-22T02:40:41.552Z",
       "items": [
         {
           "name": "PNEU 255/50R19 EAGLE F1 ASYMMETRIC SUV 107 Y",
@@ -172,18 +172,6 @@
           "available": true
         },
         {
-          "name": "165/70R13 83T KELLY EDGE TOURING 2 SL (117809)",
-          "sku": "117809",
-          "url": "https://libercar.com.br/produto/165-70r13-83t-kelly-edge-touring-2-sl-117809/",
-          "price": 27600,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 3750,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "175/65R14 86H KELLY EDGE TOURING 2 SL (118299)",
           "sku": "118299",
           "url": "https://libercar.com.br/produto/175-65r14-86h-kelly-edge-touring-2-sl-118299/",
@@ -215,6 +203,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 4413,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "165/70R13 83T KELLY EDGE TOURING 2 SL (117809)",
+          "sku": "117809",
+          "url": "https://libercar.com.br/produto/165-70r13-83t-kelly-edge-touring-2-sl-117809/",
+          "price": 27600,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 3750,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -736,18 +736,6 @@
           "available": true
         },
         {
-          "name": "215/45R18 WRANGLER TERRITORY HT 93V BB71 (141352)",
-          "sku": "141352",
-          "url": "https://libercar.com.br/produto/215-45r18-wrangler-territory-ht-93v-bb71-141352/",
-          "price": 66240,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 9000,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "215/65R16 102H WRANGLER FORTITUDE HT XL (110740)",
           "sku": "110740",
           "url": "https://libercar.com.br/produto/pneu-215-65r16-wrangler-fortitude-102-h/",
@@ -923,6 +911,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 10175,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "215/45R18 WRANGLER TERRITORY HT 93V BB71 (141352)",
+          "sku": "141352",
+          "url": "https://libercar.com.br/produto/215-45r18-wrangler-territory-ht-93v-bb71-141352/",
+          "price": 66240,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 9000,
           "quantity": 1,
           "category": "pneu",
           "available": true

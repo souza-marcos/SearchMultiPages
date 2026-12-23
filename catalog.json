@@ -2,14 +2,14 @@
   "stores": {
     "mr": {
       "status": "unavailable",
-      "attempted": "2026-12-23T01:25:19.767Z",
+      "attempted": "2026-12-23T16:38:13.589Z",
       "checked": null,
       "items": []
     },
     "oleo": {
-      "status": "unavailable",
-      "attempted": "2026-12-23T01:25:19.767Z",
-      "checked": "2026-12-22T16:46:45.840Z",
+      "status": "ok",
+      "checked": "2026-12-23T16:38:13.589Z",
+      "attempted": "2026-12-23T16:38:13.589Z",
       "items": [
         {
           "name": "Pneu Firestone F700 175/65 R14",
@@ -132,8 +132,8 @@
     },
     "libercar": {
       "status": "ok",
-      "checked": "2026-12-23T01:25:19.767Z",
-      "attempted": "2026-12-23T01:25:19.767Z",
+      "checked": "2026-12-23T16:38:13.589Z",
+      "attempted": "2026-12-23T16:38:13.589Z",
       "items": [
         {
           "name": "PNEU 255/50R19 EAGLE F1 ASYMMETRIC SUV 107 Y",

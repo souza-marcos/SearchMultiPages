@@ -2,14 +2,14 @@
   "stores": {
     "mr": {
       "status": "unavailable",
-      "attempted": "2026-12-25T01:20:36.935Z",
+      "attempted": "2026-12-25T16:36:03.314Z",
       "checked": null,
       "items": []
     },
     "oleo": {
       "status": "ok",
-      "checked": "2026-12-25T01:20:36.935Z",
-      "attempted": "2026-12-25T01:20:36.935Z",
+      "checked": "2026-12-25T16:36:03.314Z",
+      "attempted": "2026-12-25T16:36:03.314Z",
       "items": [
         {
           "name": "Pneu Firestone F700 175/65 R14",
@@ -132,8 +132,8 @@
     },
     "libercar": {
       "status": "ok",
-      "checked": "2026-12-25T01:20:36.935Z",
-      "attempted": "2026-12-25T01:20:36.935Z",
+      "checked": "2026-12-25T16:36:03.314Z",
+      "attempted": "2026-12-25T16:36:03.314Z",
       "items": [
         {
           "name": "PNEU 255/50R19 EAGLE F1 ASYMMETRIC SUV 107 Y",
@@ -400,18 +400,6 @@
           "available": true
         },
         {
-          "name": "185/70R14 88H EFFICIENTGRIP PERFORMANCE SL (107830)",
-          "sku": "107830",
-          "url": "https://libercar.com.br/produto/pneu-185-70r14-efficientgrip-performance-88-h/",
-          "price": 43332,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 5888,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "185/60R15 88H EAGLE SPORT 2 XL (111463)",
           "sku": "111463",
           "url": "https://libercar.com.br/produto/185-60r15-88h-eagle-sport-2-xl-111463-2/",
@@ -527,6 +515,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 6886,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "185/70R14 88H EFFICIENTGRIP PERFORMANCE SL (107830)",
+          "sku": "107830",
+          "url": "https://libercar.com.br/produto/pneu-185-70r14-efficientgrip-performance-88-h/",
+          "price": 43332,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 5888,
           "quantity": 1,
           "category": "pneu",
           "available": true

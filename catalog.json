@@ -1,9 +1,15 @@
 {
   "stores": {
+    "mr": {
+      "status": "unavailable",
+      "attempted": "2026-12-31T17:12:50.308Z",
+      "checked": null,
+      "items": []
+    },
     "oleo": {
       "status": "ok",
-      "checked": "2026-12-31T01:43:48.963Z",
-      "attempted": "2026-12-31T01:43:48.963Z",
+      "checked": "2026-12-31T17:12:50.308Z",
+      "attempted": "2026-12-31T17:12:50.308Z",
       "items": [
         {
           "name": "Pneu Firestone F700 175/65 R14",
@@ -124,16 +130,10 @@
         }
       ]
     },
-    "mr": {
-      "status": "unavailable",
-      "attempted": "2026-12-31T01:43:48.963Z",
-      "checked": null,
-      "items": []
-    },
     "libercar": {
       "status": "ok",
-      "checked": "2026-12-31T01:43:48.963Z",
-      "attempted": "2026-12-31T01:43:48.963Z",
+      "checked": "2026-12-31T17:12:50.308Z",
+      "attempted": "2026-12-31T17:12:50.308Z",
       "items": [
         {
           "name": "PNEU 255/50R19 EAGLE F1 ASYMMETRIC SUV 107 Y",
@@ -160,18 +160,6 @@
           "available": true
         },
         {
-          "name": "175/65R14 86H KELLY EDGE TOURING 2 SL (118299)",
-          "sku": "118299",
-          "url": "https://libercar.com.br/produto/175-65r14-86h-kelly-edge-touring-2-sl-118299/",
-          "price": 29348,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 3988,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
           "name": "175/70R13 82T KELLY EDGE TOURING 2 SL (117808)",
           "sku": "117808",
           "url": "https://libercar.com.br/produto/175-70r13-82t-kelly-edge-touring-2-sl-117808/",
@@ -179,6 +167,18 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 3638,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
+          "name": "175/65R14 86H KELLY EDGE TOURING 2 SL (118299)",
+          "sku": "118299",
+          "url": "https://libercar.com.br/produto/175-65r14-86h-kelly-edge-touring-2-sl-118299/",
+          "price": 29348,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 3988,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -247,10 +247,10 @@
           "name": "185/70R14 88H KELLY EDGE TOURING 2 SL (117830)",
           "sku": "117830",
           "url": "https://libercar.com.br/produto/pneu-185-70r14-edge-touring-2-88-h/",
-          "price": 39008,
+          "price": 41299,
           "payment": "Pix",
           "installments": 8,
-          "installment": 5300,
+          "installment": 5611,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -271,10 +271,10 @@
           "name": "175/65R15 84T KELLY EDGE SPORT 2 SL (117833)",
           "sku": "117833",
           "url": "https://libercar.com.br/produto/pneu-175-65r15-edge-sport-2-84-t/",
-          "price": 40020,
+          "price": 41666,
           "payment": "Pix",
           "installments": 8,
-          "installment": 5438,
+          "installment": 5661,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -287,18 +287,6 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 5450,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
-          "name": "185/65R15 EDGE SPORT 2 88H SL FE73 (141456)",
-          "sku": "141456",
-          "url": "https://libercar.com.br/produto/185-65r15-edge-sport-2-88h-sl-fe73-141456/",
-          "price": 40664,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 5525,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -340,6 +328,18 @@
           "available": true
         },
         {
+          "name": "185/65R15 EDGE SPORT 2 88H SL FE73 (141456)",
+          "sku": "141456",
+          "url": "https://libercar.com.br/produto/185-65r15-edge-sport-2-88h-sl-fe73-141456/",
+          "price": 41934,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 5698,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
+        },
+        {
           "name": "185/65R14 86H KELLY EDGE TOURING 2 (117832)",
           "sku": "117832",
           "url": "https://libercar.com.br/produto/pneu-185-65r14-edge-touring-2-86-h/",
@@ -355,10 +355,10 @@
           "name": "195/55R15 85H EAGLE SPORT 2 SL (111462)",
           "sku": "111462",
           "url": "https://libercar.com.br/produto/195-55r15-85h-eagle-sport-2-sl-111462/",
-          "price": 42688,
+          "price": 46175,
           "payment": "Pix",
           "installments": 8,
-          "installment": 5800,
+          "installment": 6274,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -427,10 +427,10 @@
           "name": "205/60R15 91H EFFICIENTGRIP PERFORMANCE (118140) (142093)",
           "sku": "142093",
           "url": "https://libercar.com.br/produto/205-60r15-91h-efficientgrip-performance-118140-142093/",
-          "price": 47932,
+          "price": 50922,
           "payment": "Pix",
           "installments": 8,
-          "installment": 6513,
+          "installment": 6919,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -571,10 +571,10 @@
           "name": "225/50R17 EAGLE SPORT 2 94V SL CC71 (111467)",
           "sku": "111467",
           "url": "https://libercar.com.br/produto/pneu-225-50r17-eagle-sport-2-94-v/",
-          "price": 57960,
+          "price": 58889,
           "payment": "Pix",
           "installments": 8,
-          "installment": 7875,
+          "installment": 8001,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -635,18 +635,6 @@
           "payment": "Pix",
           "installments": 8,
           "installment": 9000,
-          "quantity": 1,
-          "category": "pneu",
-          "available": true
-        },
-        {
-          "name": "215/55R17 94V EFFICIENTGRIP SUV (110515) (140923)",
-          "sku": "140923",
-          "url": "https://libercar.com.br/produto/215-55r17-94v-efficientgrip-suv-110515-140923/",
-          "price": 63388,
-          "payment": "Pix",
-          "installments": 8,
-          "installment": 8613,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -775,10 +763,10 @@
           "name": "205/50R17 89V EAGLE TOURING SL (110733)",
           "sku": "110733",
           "url": "https://libercar.com.br/produto/205-50r17-89v-eagle-touring-sl-110733/",
-          "price": 72956,
+          "price": 74465,
           "payment": "Pix",
           "installments": 8,
-          "installment": 9913,
+          "installment": 10118,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -811,10 +799,10 @@
           "name": "205/70R15 106/104R G-32 CARGO MARATHON 2 (109645)",
           "sku": "109645",
           "url": "https://libercar.com.br/produto/pneu-205-70r15-cargo-marathon-2-106-104-r/",
-          "price": 75348,
+          "price": 78165,
           "payment": "Pix",
           "installments": 8,
-          "installment": 10238,
+          "installment": 10620,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -1015,10 +1003,10 @@
           "name": "265/65R17 112H WRANGLER WORKHORSE AT SL (111438)",
           "sku": "111438",
           "url": "https://libercar.com.br/produto/pneu-265-65r17-wrangler-workhorse-at-112-h/",
-          "price": 101108,
+          "price": 102617,
           "payment": "Pix",
           "installments": 8,
-          "installment": 13738,
+          "installment": 13943,
           "quantity": 1,
           "category": "pneu",
           "available": true
@@ -1278,7 +1266,7 @@
         {
           "name": "215/65R16 102H WRANGLER ALL-TERRAIN ADVENTURE (110296)",
           "sku": "110296",
-          "url": "https://libercar.com.br/produtos/page/9/",
+          "url": "https://libercar.com.br/produtos/page/8/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -1422,7 +1410,7 @@
         {
           "name": "265/40R20 104Y EAGLE F1 ASYMMETRIC XL TL (105781)",
           "sku": "105781",
-          "url": "https://libercar.com.br/produtos/page/10/",
+          "url": "https://libercar.com.br/produtos/page/9/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -1566,7 +1554,7 @@
         {
           "name": "255/40R20 101Y EAGLE F1 ASYMMETRIC 2 XL (105257)",
           "sku": "105257",
-          "url": "https://libercar.com.br/produtos/page/11/",
+          "url": "https://libercar.com.br/produtos/page/10/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -1710,7 +1698,7 @@
         {
           "name": "32X11.50R15LT 113Q WRANGLER MT/R KEVLAR BLS (106237)",
           "sku": "106237",
-          "url": "https://libercar.com.br/produtos/page/12/",
+          "url": "https://libercar.com.br/produtos/page/11/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -1854,7 +1842,7 @@
         {
           "name": "245/35R18 88Y EAGLE F1 ASYMMETRIC 2 ROF SL (105368)",
           "sku": "105368",
-          "url": "https://libercar.com.br/produtos/page/13/",
+          "url": "https://libercar.com.br/produtos/page/12/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -1998,7 +1986,7 @@
         {
           "name": "245/50ZR18 100Y EAGLE F1 ASYMMETRIC 2 SL (109505)",
           "sku": "109505",
-          "url": "https://libercar.com.br/produtos/page/14/",
+          "url": "https://libercar.com.br/produtos/page/13/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -2142,7 +2130,7 @@
         {
           "name": "275/40R19 101Y EXCELLENCE ROF (103149)",
           "sku": "103149",
-          "url": "https://libercar.com.br/produtos/page/15/",
+          "url": "https://libercar.com.br/produtos/page/14/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -2286,7 +2274,7 @@
         {
           "name": "235/65R17 104V WRANGLER HP ALL WEATHER (110555)",
           "sku": "110555",
-          "url": "https://libercar.com.br/produtos/page/16/",
+          "url": "https://libercar.com.br/produtos/page/15/",
           "price": 92,
           "payment": "Pix",
           "installments": 1,
@@ -2587,10 +2575,10 @@
           "name": "175/70R14 88T EFFICIENTGRIP PERFORMANCE XL (109747)",
           "sku": "109747",
           "url": "https://libercar.com.br/produto/175-70r14-88t-efficientgrip-performance-xl-109747/",
-          "price": 45908,
+          "price": 47380,
           "payment": "Pix",
           "installments": 8,
-          "installment": 6238,
+          "installment": 6438,
           "quantity": 1,
           "category": "pneu",
           "available": false
@@ -2718,7 +2706,7 @@
         {
           "name": "255/75R15 109/105S KELLY EDGE SUV (108719)",
           "sku": "108719",
-          "url": "https://libercar.com.br/produtos/page/19/",
+          "url": "https://libercar.com.br/produtos/page/18/",
           "price": 58040,
           "payment": "Pix",
           "installments": 8,
@@ -2731,10 +2719,10 @@
           "name": "205/45R18 86V EAGLE TOURING (110711)",
           "sku": "110711",
           "url": "https://libercar.com.br/produto/pneu-205-45r18-eagle-touring-86-v/",
-          "price": 58144,
+          "price": 61566,
           "payment": "Pix",
           "installments": 8,
-          "installment": 7900,
+          "installment": 8365,
           "quantity": 1,
           "category": "pneu",
           "available": false
@@ -2810,6 +2798,18 @@
           "quantity": 1,
           "category": "pneu",
           "available": false
+        },
+        {
+          "name": "215/55R17 94V EFFICIENTGRIP SUV (110515) (140923)",
+          "sku": "140923",
+          "url": "https://libercar.com.br/produto/215-55r17-94v-efficientgrip-suv-110515-140923/",
+          "price": 66028,
+          "payment": "Pix",
+          "installments": 8,
+          "installment": 8971,
+          "quantity": 1,
+          "category": "pneu",
+          "available": true
         },
         {
           "name": "265/70R16 112H EFFICIENTGRIP SUV (107880)",
@@ -3031,10 +3031,10 @@
           "name": "195/55R16 91V EFFICIENTGRIP PERFORMANCE XL DS (111743)",
           "sku": "111743",
           "url": "https://libercar.com.br/produto/pneu-195-55r16-efficientgrip-performance-91-v/",
-          "price": 86296,
+          "price": 66884,
           "payment": "Pix",
           "installments": 8,
-          "installment": 11725,
+          "installment": 9088,
           "quantity": 1,
           "category": "pneu",
           "available": false
@@ -3163,10 +3163,10 @@
           "name": "235/55R19 105V EFFICIENTGRIP SUV XL (108770)",
           "sku": "108770",
           "url": "https://libercar.com.br/produto/pneu-235-55r19-efficientgrip-suv-105-v/",
-          "price": 132388,
+          "price": 138313,
           "payment": "Pix",
           "installments": 8,
-          "installment": 17988,
+          "installment": 18793,
           "quantity": 1,
           "category": "pneu",
           "available": false
